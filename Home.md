@@ -1,1 +1,1 @@
-Welcome to the [TrustEDU Network](http://trustedu.network) Wiki!
+## Welcome to the [TrustEDU Network](http://trustedu.network) Wiki!
